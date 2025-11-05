@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Wrapper -->
+  <div class="main-container">
+
+    <!-- Left: Image Section -->
+    <div class="image-container">
+      <img src="New-blog-graphic-16.jpg" alt="Registration Illustration">
+    </div>
+
+    <!-- Right: Registration Form -->
+    <div class="form-container">
+      <h2>Registration Form</h2>
+      <form id="registrationForm">
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Enter your full name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="password">Password</label>
+        <div class="password-container">
+          <input type="password" id="password" placeholder="Enter password">
+          <span class="toggle-password" onclick="togglePassword()">👁️</span>
+        </div>
+
+        <label>Gender</label>
+        <div class="gender-options">
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="male"> Male</label>
+        </div>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob">
+
+        <label for="course">Select Course</label>
+        <select id="course">
+          <option value="">Select Course</option>
+          <option value="DSA">Data Structures</option>
+          <option value="AI">Artificial Intelligence</option>
+          <option value="DB">Database Systems</option>
+          <option value="SE">Software Engineering</option>
+        </select>
+
+        <div class="button-container">
+        
+          <button type="reset" class="reset-btn">Reset</button>
+            <button type="button" class="submit-btn" onclick="validateForm()">Submit</button>
+        </div>
+
+        <p id="feedback" class="feedback"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
